@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>💖 K-Drama Countdown</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💖 Our Special Moment Countdown 💖</h1>
+
+    <div class="input-section">
+      <label for="targetTime">✨ Set the Date & Time ✨</label>
+      <input type="datetime-local" id="targetTime" />
+      <button id="startBtn">Start Countdown</button>
+    </div>
+
+    <div class="countdown" id="countdownDisplay">-- : -- : -- : --</div>
+    <div class="message" id="message"></div>
+  </div>
+
+  <audio id="endingAudio" src="audio/ending.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

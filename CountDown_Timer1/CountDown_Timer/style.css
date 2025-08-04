@@ -1,0 +1,114 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(145deg, #ffe6f0, #f0e6ff);
+  color: #4a4a4a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+  overflow: hidden;
+}
+
+.container {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+  position: relative;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 2.8rem;
+  color: #d63384;
+  margin-bottom: 25px;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+label {
+  font-size: 1.2rem;
+  color: #6c3483;
+}
+
+input[type="datetime-local"] {
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid #d63384;
+  font-size: 1rem;
+  width: 80%;
+  text-align: center;
+}
+
+button {
+  background-color: #d63384;
+  color: white;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #bf2e74;
+  transform: scale(1.05);
+}
+
+.countdown {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #6c3483;
+  letter-spacing: 1px;
+}
+
+.message {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: #ff4da6;
+  animation: popUp 1s ease infinite alternate;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popUp {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+/* Floating hearts animation */
+.heart {
+  position: absolute;
+  color: #ff8fa3;
+  font-size: 24px;
+  animation: floatUp 3s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 0.8; }
+  50% { transform: translateY(-80px) scale(1.2); opacity: 1; }
+  100% { transform: translateY(-150px) scale(1); opacity: 0; }
+}
